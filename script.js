@@ -55,7 +55,7 @@ firstnames.forEach(function (firstname) {
   });
 });
 var typed = new Typed(".text", {
-  strings: ["Linkedin", "Instagram", "Email", "Twitter", "Github"],
+  strings: ["LinkedIn", "Instagram", "Email", "Twitter", "GitHub"],
   typeSpeed: 100,
   backSpeed: 100,
   backDelay: 1000,

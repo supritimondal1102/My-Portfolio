@@ -33,7 +33,7 @@
 
 ---
 
-## Webiste Made by using
+## Website Made Using
 
 - **HTML5**: Building structured web pages.
 - **CSS3**: Crafting responsive and visually appealing designs.
